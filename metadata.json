@@ -1,0 +1,7 @@
+{
+  "name": "PolyglotAI - Language Explorer",
+  "description": "An AI-powered translation and language exploration tool featuring a corrected global language database with text-based language flags.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
